@@ -1,32 +1,26 @@
 ## Hi, I'm Armin Khalilzadeh 👋
 
-M.Sc. student in Economics at **Sharif University of Technology** (GPA 18.49/20, all coursework completed).
-I work on **spatial and regional economics**, **political economy** and **applied microeconometrics**,
-and I am applying to PhD programs in Economics.
+M.Sc. candidate in Economics at **Sharif University of Technology** (GPA 18.49/20, all coursework completed).
+I work on **spatial and regional economics**, **applied microeconometrics**, and **political economy**, and I am applying to PhD programs in Economics.
 
-### 🔭 Current research
+### 🔭 Research
 
-**Spatial inequality in Iran with nighttime lights** (M.Sc. thesis, supervisor: Dr. Saeed Tajrishy)<br>
-I built a 2012–2024 provincial panel for Iran's 31 provinces that combines VIIRS nighttime lights with provincial GDP,
-census population and household expenditure (HIES). I use it to validate lights as a proxy for economic activity and to
-measure inequality across provinces. Extending the series back to 1992 with DMSP data is the next step.
+**Places and People: Spatial Inequality Across Iranian Provinces and Cities and Its Co-Movement with Interpersonal Inequality, 1992–2024** *(M.Sc. thesis; supervisor: Dr. Saeed Tajrishy)*<br>
+I build a multi-scale empirical framework for Iran combining 30 boundary-consistent provincial units (1992–2024), all 31 modern provinces (2011–2024), and 1,649 satellite-defined cities delineated from 500 m VIIRS nighttime lights (2012–2024) with pixel-level gas-flare masking and GHSL urban protection (`GHS-SMOD` / `GHS-POP`). Validated against 32 years of official national accounts (R² = 0.949 on Non-Mining Real GDP), the results show that provincial Non-Oil GDP inequality edged downward over the past decade (0.2235 → 0.2131), whereas inter-city inequality rose (0.3989 → 0.4564 in 2022 → 0.4269 in 2024) and co-moves positively with national household expenditure inequality (HIES Gini) even after linear detrending.
 
-- 📄 [Writing sample (PDF)](https://github.com/arminkhalilzadeh/arminkhalilzadeh/blob/main/papers/Khalilzadeh_Writing_Sample_NTL_Iran.pdf): *Measuring Spatial Inequality in Iran with Nighttime Lights: Validation, Gas Flaring and the Limits of a Satellite Proxy*
-- 📄 [Thesis proposal (PDF)](https://github.com/arminkhalilzadeh/arminkhalilzadeh/blob/main/papers/Khalilzadeh_Thesis_Proposal.pdf): *Places and People: The Evolution of Spatial Inequality in Iran and Its Relation to Interpersonal Inequality*
-- 💻 [Code and results](https://github.com/arminkhalilzadeh/iran-ntl-regional-inequality) (Python + Stata)
+- 📄 [**PhD Writing Sample (PDF, 11 pp., Dec 2026)**](https://github.com/arminkhalilzadeh/arminkhalilzadeh/blob/main/papers/Khalilzadeh_PhD_Writing_Sample_Places_and_People.pdf): *Places and People: Spatial Inequality Across Iranian Provinces and Cities and Its Co-Movement with Interpersonal Inequality, 1992–2024*
+- 📄 [**M.Sc. Thesis Proposal (PDF, Nov 2026)**](https://github.com/arminkhalilzadeh/arminkhalilzadeh/blob/main/papers/Khalilzadeh_Thesis_Proposal.pdf): *Places and People: The Evolution of Spatial Inequality in Iran and Its Relation to Interpersonal Inequality*
+- 💻 [**Replication Code, Data Pipeline & Figures**](https://github.com/arminkhalilzadeh/iran-ntl-regional-inequality) (Python + Stata 17)
 
 ### 🧰 Other projects
 
 - [**applied-econometrics-causal-inference**](https://github.com/arminkhalilzadeh/applied-econometrics-causal-inference):
-  my own implementations of difference-in-differences (event-study, staggered adoption) and synthetic control,
-  regression discontinuity using standard libraries, and a simplified Rambachan–Roth-style sensitivity analysis.
-  Includes unit tests and CI.
+  from-scratch Python implementations of difference-in-differences (event-study, Callaway–Sant'Anna, Goodman-Bacon decomposition) and synthetic control, regression discontinuity, and Rambachan–Roth-style sensitivity analysis, with `pytest` unit tests and GitHub Actions CI.
 
 ### 🎓 Experience
 
-- **Research assistant** to Dr. Masoud Nili (Sharif), since May 2026: political economy textbook (literature, data work, drafting).
-- **Teaching assistant** at Sharif: Microeconomics I (M.Sc.), Political Economy, Econometrics I, Econometrics for B.Sc. students;
-  and Mathematical Economics at Amirkabir University.
+- **Research assistant** to Dr. Masoud Nili (Sharif University of Technology), since May 2026: political economy textbook (literature synthesis, data work, and drafting).
+- **Teaching assistant** at Sharif University of Technology: Microeconomics I (M.Sc.), Political Economy, Econometrics I, and Econometrics (B.Sc.); Mathematical Economics at Amirkabir University of Technology.
 
 ### 📫 Contact
 
